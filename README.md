@@ -1,4 +1,4 @@
-**There is no Masterlooter in Shadowlands so there is no use for this addon in Retail, but this should be usable in Classic Era / Cata.**
+**There is no Masterlooter in Shadowlands so there is no use for this addon in Retail, but this should be usable in Classic variants and Forever.**
 
 # Drunkard Suicide Kings
 

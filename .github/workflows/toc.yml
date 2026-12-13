@@ -12,10 +12,11 @@ jobs:
       - name: Clone project
         uses: actions/checkout@v7
 
-      - name: Update TOC Interface version # Vanilla -> Legion
+      - name: Update TOC Interface version # Vanilla -> Legion + Forever
         uses: p3lim/toc-interface-updater@v4
         with:
           flavor: |
+            forever
             mists
             wrath
             tbc
