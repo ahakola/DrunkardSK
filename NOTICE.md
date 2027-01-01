@@ -3,7 +3,7 @@
 **Drunkard Suicide Kings - A Suicide Kings loot distribution addon**
 
 Copyright (C) 2009-2013  Aaron Castor  
-Copyright (C) 2013-2026  ahakola
+Copyright (C) 2013-2027  ahakola
 
 This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
