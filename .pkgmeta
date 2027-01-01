@@ -30,6 +30,7 @@ externals:
         tag: latest
 
 ignore:
+    - LibStub/tests
     - LICENSE.md
+    - NOTICE.md
     - README.md
-    - .travis.yml
